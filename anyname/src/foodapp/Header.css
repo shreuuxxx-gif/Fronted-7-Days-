@@ -1,0 +1,16 @@
+.Header-style{
+    display: flex;
+    flex-direction: row;
+    gap: 1250px;
+    margin-right: 30px;
+}
+.h1tag{
+    font-style: italic;
+    margin-left: 45px;
+}
+.h2tag:hover{
+    text-decoration: underline;
+}
+.main-container{
+    background-color: red;
+}

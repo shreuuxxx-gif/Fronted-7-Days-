@@ -1,0 +1,21 @@
+.Footer-style{
+    display: flex;
+    gap: 130px;
+    background-color: rgb(236, 235, 235);
+    margin-top: 25px;
+}
+.Card{
+    color: black;
+}
+.logo{
+    height: 50px;
+    width: 200px;
+    margin-bottom: 0px;
+}
+.social{
+    color: black;
+}
+.media{
+    margin-right: 20px;
+    justify-content: space-between;
+}
